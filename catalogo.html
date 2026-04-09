@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo AgroElite | Compra Maquinaria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-black text-green-700">AGRO<span class="text-gray-900">ELITE</span></div>
+            <div class="flex space-x-6 font-bold text-sm uppercase">
+                <a href="index.html" class="hover:text-green-600 transition">Inicio</a>
+                <a href="catalogo.html" class="text-green-700">Catálogo</a>
+                <a href="soporte.html" class="hover:text-green-600 transition">Soporte</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-6 py-12 flex flex-col lg:flex-row gap-8">
+        <aside class="w-full lg:w-1/4 space-y-6">
+            <div class="bg-white p-6 rounded-2xl shadow-lg border border-gray-100">
+                <h3 class="font-black text-xl mb-6 flex items-center"><i class="fas fa-filter mr-2 text-green-600"></i> FILTROS</h3>
+                
+                <div class="mb-6">
+                    <label class="block font-bold text-gray-700 text-sm mb-3">TIPO DE MÁQUINA</label>
+                    <select class="w-full p-3 rounded-xl bg-gray-50 border-none ring-2 ring-gray-100">
+                        <option>Tractores de Alta Potencia</option>
+                        <option>Cosechadoras</option>
+                        <option>Implementos y Aperos</option>
+                    </select>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block font-bold text-gray-700 text-sm mb-3">POTENCIA (HP)</label>
+                    <input type="range" min="100" max="600" class="w-full accent-green-600">
+                    <div class="flex justify-between text-xs font-bold text-gray-400 mt-2"><span>100 HP</span><span>600 HP</span></div>
+                </div>
+
+                <div class="mb-6">
+                    <label class="block font-bold text-gray-700 text-sm mb-3">TRANSMISIÓN</label>
+                    <div class="space-y-2">
+                        <label class="flex items-center space-x-2 text-sm"><input type="checkbox" class="accent-green-600" checked> <span>Mecánica</span></label>
+                        <label class="flex items-center space-x-2 text-sm"><input type="checkbox" class="accent-green-600"> <span>IVT Automática</span></label>
+                    </div>
+                </div>
+
+                <button class="w-full bg-gray-900 text-white font-black py-3 rounded-xl hover:bg-green-700 transition uppercase tracking-widest text-xs">Aplicar Filtros</button>
+            </div>
+        </aside>
+
+        <div class="w-full lg:w-3/4 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl border border-gray-100 group">
+                <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=600" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+                <div class="p-8">
+                    <h3 class="text-2xl font-black mb-1">John Deere 8R 410</h3>
+                    <p class="text-gray-400 text-sm mb-4 font-bold">Serie High Performance</p>
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-3xl font-black text-green-700">185.000€</span>
+                        <span class="bg-green-100 text-green-700 text-[10px] font-bold px-2 py-1 rounded">STOCK OK</span>
+                    </div>
+                    <button class="w-full bg-orange-600 text-white font-black py-4 rounded-xl shadow-lg shadow-orange-600/30 hover:bg-orange-700 transition uppercase">Añadir al Carrito</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl border border-gray-100 group">
+                <img src="https://images.unsplash.com/photo-1594913785162-e6785b493bd2?q=80&w=600" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+                <div class="p-8">
+                    <h3 class="text-2xl font-black mb-1">Claas Axion 960</h3>
+                    <p class="text-gray-400 text-sm mb-4 font-bold">Tecnología Alemana Cmatic</p>
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-3xl font-black text-green-700">210.000€</span>
+                        <span class="bg-green-100 text-green-700 text-[10px] font-bold px-2 py-1 rounded">STOCK OK</span>
+                    </div>
+                    <button class="w-full bg-orange-600 text-white font-black py-4 rounded-xl shadow-lg shadow-orange-600/30 hover:bg-orange-700 transition uppercase">Añadir al Carrito</button>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl border border-gray-100 group">
+                <img src="https://images.unsplash.com/photo-1530268578403-df6e89da0d30?q=80&w=600" class="w-full h-56 object-cover group-hover:scale-105 transition duration-500">
+                <div class="p-8">
+                    <h3 class="text-2xl font-black mb-1">New Holland T7</h3>
+                    <p class="text-gray-400 text-sm mb-4 font-bold">Eficiencia en Transporte</p>
+                    <div class="flex justify-between items-center mb-6">
+                        <span class="text-3xl font-black text-green-700">145.000€</span>
+                        <span class="bg-orange-100 text-orange-700 text-[10px] font-bold px-2 py-1 rounded">BAJO PEDIDO</span>
+                    </div>
+                    <button class="w-full bg-orange-600 text-white font-black py-4 rounded-xl shadow-lg shadow-orange-600/30 hover:bg-orange-700 transition uppercase">Reservar Unidad</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
